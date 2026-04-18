@@ -121,7 +121,7 @@ const Projects = () => {
     <SectionContainer id="projects">
       <SectionHeader>
         <Title><FunnyText text="Selected Works" /></Title>
-        <span style={{ fontSize: '1.2rem' }}>(2023-24)</span>
+        <span style={{ fontSize: '1.2rem' }}>(2025-26)</span>
       </SectionHeader>
 
       <ProjectList>

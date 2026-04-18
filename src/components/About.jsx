@@ -221,7 +221,7 @@ const About = () => {
           <div style={{ color: '#fff' }}> {/* Override theme text color */}
             <h3 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Currently Exploring</h3>
             <div style={{ fontSize: '2rem', fontWeight: 'bold' }}>
-              <FunnyText text="Web3 & 3D WebGL" />
+              <FunnyText text="Full Stack Development" />
             </div>
           </div>
         </UpdateBox>
